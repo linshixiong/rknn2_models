@@ -1,0 +1,31 @@
+# Always-on >=4-syllable local command words for sherpa-onnx Zipformer KWS.
+# Higher trigger threshold (#0.35-0.38) and lower boost (:2.0) reduce false accepts
+# compared to the primary wake word ("你好奥拉").
+# Every label starts with "cmd:" so em-voiced routes it directly to ActionDispatcher
+# without playing "我在" or opening the full-screen dialogue UI.
+
+y īn l iàng t iáo d à :2.0 #0.38 @cmd:volume_up
+y īn l iàng t iáo x iǎo :2.0 #0.38 @cmd:volume_down
+g uān b ì sh ēng y īn :2.0 #0.38 @cmd:mute_on
+q ǔ x iāo j ìng y īn :2.0 #0.38 @cmd:mute_off
+g uān b ì p íng m ù :2.0 #0.38 @cmd:screen_off
+d iǎn l iàng p íng m ù :2.0 #0.38 @cmd:screen_on
+p íng m ù t iáo l iàng :2.0 #0.38 @cmd:brightness_up
+p íng m ù t iáo àn :2.0 #0.38 @cmd:brightness_down
+z àn t íng b ō f àng :2.0 #0.38 @cmd:music_pause
+j ì x ù b ō f àng :2.0 #0.38 @cmd:music_play
+t íng zh ǐ b ō f àng :2.0 #0.38 @cmd:music_stop
+x ià y ī sh ǒu g ē :2.0 #0.38 @cmd:music_next
+x ià y ì sh ǒu g ē :2.0 #0.38 @cmd:music_next
+sh àng y ī sh ǒu g ē :2.0 #0.38 @cmd:music_prev
+sh àng y ì sh ǒu g ē :2.0 #0.38 @cmd:music_prev
+g uān b ì n ào zh ōng :2.2 #0.35 @cmd:alarm_dismiss
+t íng zh ǐ x iǎng l íng :2.2 #0.35 @cmd:alarm_dismiss
+sh āo h òu t í x ǐng :2.2 #0.35 @cmd:alarm_snooze
+z ài sh uì y ī h uì :2.2 #0.35 @cmd:alarm_snooze
+z ài sh uì y í h uì :2.2 #0.35 @cmd:alarm_snooze
+k āi sh ǐ zh uān zh ù :2.0 #0.38 @cmd:pomodoro_start
+zh uān zh ù m ó sh ì :2.0 #0.38 @cmd:scene_focus
+w ǎn ān m ó sh ì :2.0 #0.38 @cmd:scene_goodnight
+h uí j iā m ó sh ì :2.0 #0.38 @cmd:scene_home
+l í j iā m ó sh ì :2.0 #0.38 @cmd:scene_away
